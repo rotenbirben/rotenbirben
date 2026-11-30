@@ -1,7 +1,7 @@
+from juntagrico import defaults
 """
 Django settings for rotenbirben project.
 """
-from juntagrico import defaults
 import os
 
 # Build paths inside the project like this: os.path.join(BASE_DIR, ...)
