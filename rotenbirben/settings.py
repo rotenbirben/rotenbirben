@@ -45,8 +45,8 @@ ROOT_URLCONF = 'rotenbirben.urls'
 
 DATABASES = {
     'default': {
-        'ENGINE': os.environ.get('JUNTAGRICO_DATABASE_ENGINE','django.db.backends.sqlite3'), 
-        'NAME': os.environ.get('JUNTAGRICO_DATABASE_NAME','rotenbirben.db'), 
+        'ENGINE': os.environ.get('JUNTAGRICO_DATABASE_ENGINE','django.db.backends.sqlite3'),
+        'NAME': os.environ.get('JUNTAGRICO_DATABASE_NAME','rotenbirben.db'),
         'USER': os.environ.get('JUNTAGRICO_DATABASE_USER'), #''junatagrico', # The following settings are not used with sqlite3:
         'PASSWORD': os.environ.get('JUNTAGRICO_DATABASE_PASSWORD'), #''junatagrico',
         'HOST': os.environ.get('JUNTAGRICO_DATABASE_HOST'), #'localhost', # Empty for localhost through domain sockets or '127.0.0.1' for localhost through TCP.
@@ -144,7 +144,7 @@ if DEBUG is True:
     for key in os.environ.keys():
         if key.startswith("JUNTAGRICO_EMAIL_WHITELISTED"):
             whitelist_email_from_env(key)
-            
+
 
 
 STATIC_ROOT = os.path.join(BASE_DIR, 'static')
@@ -173,7 +173,7 @@ CRISPY_TEMPLATE_PACK = 'bootstrap4'
 """
 ORGANISATION_NAME = "Abo Rotenbirben"
 ORGANISATION_LONG_NAME = "Abo Rotenbirben"
-ORGANISATION_ADDRESS = {"name":"Rotenbirben", 
+ORGANISATION_ADDRESS = {"name":"Rotenbirben",
             "street" : "Rütistrasse",
             "number" : "5",
             "zip" : "8906",
@@ -204,4 +204,4 @@ BUSINESS_YEAR_START = {"day":20, "month":5}
 
 DEFAULT_FROM_EMAIL = 'abo@rotenbirben.ch'
 
-
+REQUIRE_SUBSCRIPTION = True
