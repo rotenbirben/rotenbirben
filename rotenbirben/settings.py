@@ -196,7 +196,7 @@ ORGANISATION_WEBSITE = {
 }
 STYLES = {'static': ['rotenbirben/css/customize.css']}
 
-SE_TZ = True
+USE_TZ = True
 TIME_ZONE = 'Europe/Zurich'
 BYLAWS = "https://rotenbirben.ch/wp-content/uploads/2024/03/Infoblatt-Gemueseabo-2024.pdf"
 ENABLE_SHARES = False
